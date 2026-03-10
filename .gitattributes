@@ -15,3 +15,6 @@
 /assets/Meshes/dragon.obj filter=lfs diff=lfs merge=lfs -text
 /assets/Meshes/locomotive.obj filter=lfs diff=lfs merge=lfs -text
 /assets/Meshes/M_B_44_Qishilong_skin_Skeleton.FBX filter=lfs diff=lfs merge=lfs -text
+/AssetsTEMP/Meshes/M_B_44_Qishilong_skin_Skeleton.FBX filter=lfs diff=lfs merge=lfs -text
+/AssetsTEMP/Meshes/dragon.obj filter=lfs diff=lfs merge=lfs -text
+/AssetsTEMP/Meshes/locomotive.obj filter=lfs diff=lfs merge=lfs -text
