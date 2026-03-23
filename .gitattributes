@@ -21,3 +21,6 @@
 /Assets/Meshes/M_B_44_Qishilong_skin_Skeleton.FBX filter=lfs diff=lfs merge=lfs -text
 /Assets/Meshes/dragon.obj filter=lfs diff=lfs merge=lfs -text
 /Assets/Meshes/locomotive.obj filter=lfs diff=lfs merge=lfs -text
+/Assets/Meshes/dragon.mesh filter=lfs diff=lfs merge=lfs -text
+/Assets/Meshes/happy-buddha.mesh filter=lfs diff=lfs merge=lfs -text
+/Assets/Sounds/EpicBattleMusic.wav filter=lfs diff=lfs merge=lfs -text
